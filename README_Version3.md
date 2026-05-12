@@ -8,7 +8,7 @@ Includes visualization using matplotlib.
 
 ### 1. Clone the repository:
 ```bash
-git clone https://github.com/Sparsshgpt/efficient-page-replacement-simulator.git
+https://github.com/PooniaVivek/Efficient-page-replacement-simulator
 cd efficient-page-replacement-simulator
 ```
 
